@@ -1,75 +1,100 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=1200&color=2EC4A6&center=true&vCenter=true&width=530&height=54&lines=%24+whoami+%E2%86%92+azhar;trace+the+bug+%C2%B7+test+the+fix;can+an+AI+patch+earn+your+trust%3F" alt="Azhar's terminal • Trace the bug, test the fix" />
+<a href="https://azharalidayo.me/"><img width="100%" src="https://raw.githubusercontent.com/AzharDayo/AzharDayo/main/assets/azhar-network.svg" alt="Azhar Ali · Software Developer · Computer Science, Cybersecurity and AI"></a>
 
-# Azhar Ali
-**Computer Science at Sukkur IBA University** · Pakistan
+**Computer Science at Sukkur IBA University** &nbsp; · &nbsp; Pakistan 🇵🇰
 
-[Portfolio](https://azharalidayo.me/) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/azhar-ali-994242330) &nbsp; / &nbsp; [Email](mailto:azharalidayo10@gmail.com) &nbsp; / &nbsp; [Try the challenge ↓](#challenge)
+<a href="https://azharalidayo.me/"><img height="30" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-60E5CE?style=for-the-badge&amp;logo=vercel&amp;logoColor=081523"></a>
+<a href="https://www.linkedin.com/in/azhar-ali-994242330"><img height="30" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-155DA8?style=for-the-badge"></a>
+<a href="mailto:azharalidayo10@gmail.com"><img height="30" alt="Email me" src="https://img.shields.io/badge/Email-FFB474?style=for-the-badge&amp;logo=gmail&amp;logoColor=081523"></a>
 
 </div>
 
-I build desktop and mobile software in **C++, Java and Python**. I like tracing a bug from what a user sees all the way down to what the machine does. That curiosity took me from x86 assembly to a question about AI.
+## 👋 Hey, I'm Azhar
 
-### How much control should a coding agent have?
+I build mobile apps with **Flutter**, web applications with **React and Node.js**, and developer tools with **Python**. My experience includes a **software engineering internship at 10Pearls** and freelance work taking client projects from the first conversation through delivery.
 
-I'm building **OSCAR AI**, a local experiment in AI-assisted code review. One model takes three roles. A planner outlines the fix, a developer drafts it, and a reviewer looks for failure cases. I get the diff and decide whether to save a separate copy.
+I got interested in access control while building an e-commerce app. Now I’m applying the same question to AI tools. **What should an agent be allowed to do on its own?**
+
+## ⚡ Inside my lab
+
+### OSCAR AI &nbsp; · &nbsp; Local coding assistant
+
+My coding assistant proposes a Python patch and shows me the diff. I can run it in isolation, compare a failed fix with its retry and decide whether to keep the change. The original file stays intact.
 
 <details>
-<summary><b>🔐 Inspect the trust boundaries</b></summary>
+<summary><b>🛡️ Open the security design</b></summary>
 
-- **Input** · The file goes to a local model. Comments inside it can contain misleading instructions.
-- **Verification** · Python checks syntax without running the candidate. A reviewer using the same model can miss the same bug.
-- **Control** · I keep the original file intact. A rejected review blocks export, and a changed source invalidates the proposal.
-
-</details>
-
-### Selected work
-
-| Project | Engineering problem |
+| Decision | How I handle it |
 | --- | --- |
-| ♟ **Chess** · Java | Which moves leave the king in check? I built move validation and a turn-based GUI. |
-| 🐍 **Snake** · Java | How do you speed up a game without losing collision checks? I wrote the game loop and score tracking. |
-| 💱 **Currency converter** · C++ | What happens when a rate request fails? I worked on API integration, input validation and error handling. |
-| 💬 **Instant messaging** · Mobile | I worked with sockets, group conversations and multimedia messages. |
+| Where does my code go? | Check the local Ollama server for cloud model tags and remote model metadata before sending source. |
+| Where does a patch run? | Only inside an opt-in Docker container or a restricted Linux worker. |
+| What if a test fails? | Allow one repair attempt and show both versions in the review dashboard. |
+| Who can publish? | A human confirms the candidate fingerprint after Docker checks pass. The tool can open a draft PR and cannot merge it. |
 
-[Explore the projects on my portfolio →](https://azharalidayo.me/#projects)
-
-<a id="challenge"></a>
-
-### ⚡ Debug challenge
-
-An AI proposes this fix for an empty list. **Would you approve it?**
-
-```python
-def average(values):
-    return sum(values) / len(values) if sum(values) else None
-```
-
-<details>
-<summary><b>Reveal a failing input</b></summary>
-
-Try `average([-5, 5])`. The sum is zero, so the function returns `None`. The correct average is `0.0`. The code confused an empty list with a zero sum.
+The offline demo runs real Linux checks with scripted model replies. Live model evaluation is still in progress.
 
 </details>
 
+### Public code
+
+| Project | What to look for |
+| --- | --- |
+| [**Gemini AI Chatbot ↗**](https://github.com/AzharDayo/Simple-Gemini-API-Chatbot) | A browser chat interface built with JavaScript, the Fetch API and Gemini. [Walk through the implementation](https://github.com/AzharDayo/Simple-Gemini-API-Chatbot/blob/master/PROJECT_DOCUMENTATION.md). |
+| [**Data Structures & Algorithms ↗**](https://github.com/AzharDayo/DSA) | My Java lab work. Compare [iterative and recursive search](https://github.com/AzharDayo/DSA/blob/main/DSA%20LAB/LAB_7/Search.java) on the same array. |
+| [**Developer Portfolio ↗**](https://github.com/AzharDayo/AzharAli-Portfolio) | A responsive site built with semantic HTML, CSS and vanilla JavaScript. [Visit the live site](https://azharalidayo.me/). |
+
 <details>
-<summary><b>See the patch and regression tests</b></summary>
+<summary><b>🌐 Explore my networking, web and mobile projects</b></summary>
 
-```python
-def average(values):
-    return sum(values) / len(values) if values else None
+- **Campus network** · Designed a three-tier network in Cisco Packet Tracer connecting multiple departments.
+- **E-commerce** · Built a React and Node.js application with MySQL and role-based access control.
+- **Mobile development** · Built and shipped 3+ Flutter apps using APIs and state management.
+- **Java chess** · Implemented move validation, check and checkmate detection in a graphical interface.
+- **C++ currency converter** · Integrated live exchange rates with input validation and error handling.
 
-assert average([]) is None
-assert average([-5, 5]) == 0.0
-assert average([2, 4]) == 3.0
-```
-
-This is why I want coding agents to show the tests behind a proposed fix.
+[See more projects on my portfolio →](https://azharalidayo.me/#projects)
 
 </details>
+
+## 🧰 Tech stack
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=cpp,java,python,js,dart,cs,php,kotlin&amp;theme=dark" alt="C++, Java, Python, JavaScript, Dart, C#, PHP, Kotlin" width="420">
+
+**Web &amp; mobile**
+
+<img src="https://skillicons.dev/icons?i=flutter,react,nextjs,nodejs,nestjs,html,css,bootstrap&amp;theme=dark" alt="Flutter, React, Next.js, Node.js, NestJS, HTML, CSS, Bootstrap" width="420">
+
+**Data &amp; tools**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,sqlite,linux,git,figma&amp;theme=dark" alt="MySQL, PostgreSQL, MongoDB, Firebase, SQLite, Linux, Git, Figma" width="420">
+
+<details>
+<summary><b>🔍 Beyond the frameworks</b></summary>
+
+- **Security** · Secure coding, OWASP Top 10 and access control
+- **Systems** · x86 assembly, Linux administration and network design
+- **Data science** · Exploratory analysis and predictive modeling in Python
+- **Digital logic** · Combinational circuits and simulation in NI Multisim
+
+</details>
+
+## 🏆 Recognition & community
+
+- **SEEF Merit Scholar** · Top 5% of my class at Sukkur IBA University
+- **Prime Minister’s Laptop Scheme** · Merit recipient
+- **Amn Bethak** · Led technology workshops for 50+ participants
 
 ---
 
-**Open to remote collaborations** · Software development, defensive security and AI tooling  
-English · Urdu · Sindhi
+<div align="center">
+
+**Open to remote work and collaborations in mobile development, security and AI tooling.**
+
+[Email me](mailto:azharalidayo10@gmail.com) &nbsp; · &nbsp; [Browse my repositories](https://github.com/AzharDayo?tab=repositories) &nbsp; · &nbsp; [View my experience](https://azharalidayo.me/#experience)
+
+English &nbsp; / &nbsp; Urdu &nbsp; / &nbsp; Sindhi
+
+</div>
