@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 222" width="960" height="222" role="img" aria-labelledby="title">
+<title id="title">Mobile, security and AI. Signals travel between a phone, a shield and a neural network.</title>
+<defs>
+<linearGradient id="night" x2="1" y2="0.5"><stop stop-color="#0b2230"/><stop offset=".5" stop-color="#091626"/><stop offset="1" stop-color="#161c36"/></linearGradient>
+<pattern width="20" height="20" id="grid" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.25" fill="#85cfff" opacity=".16"/></pattern>
+<style>text{font-family:ui-monospace,'DejaVu Sans Mono',monospace;fill:#eefaff;text-anchor:middle}
+@keyframes send{from{stroke-dashoffset:0}to{stroke-dashoffset:-250}}
+@keyframes lift{50%{transform:translateY(-7px)}}
+@keyframes scan{0%,100%{transform:translateY(-15px)}50%{transform:translateY(14px)}}
+@keyframes verify{0%,25%{stroke-dashoffset:46}48%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:-46}}
+@keyframes light{0%,40%,100%{opacity:.35}65%{opacity:1}}
+@media (prefers-reduced-motion:no-preference){
+.wire{animation:send 4s linear infinite}
+.tile{animation:lift 4s ease-in-out infinite}
+.scan{animation:scan 2.5s ease-in-out infinite}
+.check{stroke-dasharray:46;animation:verify 4s ease-in-out infinite}
+.neuron{animation:light 2s ease-in-out infinite}
+}</style>
+</defs>
+<rect width="960" height="222" rx="22" fill="url(#night)"/>
+<rect width="960" height="222" rx="22" fill="url(#grid)"/>
+<ellipse cx="170" cy="95" rx="99" ry="68" fill="#5ff3cf" opacity=".035"/><ellipse cx="480" cy="95" rx="99" ry="68" fill="#ffb570" opacity=".035"/><ellipse cx="790" cy="95" rx="99" ry="68" fill="#a69dff" opacity=".035"/><g fill="none" stroke="#5ff3cf" stroke-linecap="round"><path d="M0 94 H11 l26 -23 h36 l26 23 H170" opacity=".35" stroke-width="2"/>
+<path class="wire" style="animation-delay:0.18s" d="M0 94 H11 l26 -23 h36 l26 23 H170" stroke-dasharray="17 233" stroke-dashoffset="-101" stroke-width="4"/></g><g fill="none" stroke="#5ff3cf" stroke-linecap="round"><path d="M0 106 H11 l26 0 h36 l26 0 H170" opacity=".35" stroke-width="2"/>
+<path class="wire" style="animation-delay:-0.00s" d="M0 106 H11 l26 0 h36 l26 0 H170" stroke-dasharray="17 233" stroke-dashoffset="-80" stroke-width="4"/></g><g fill="none" stroke="#5ff3cf" stroke-linecap="round"><path d="M0 118 H11 l26 23 h36 l26 -23 H170" opacity=".35" stroke-width="2"/>
+<path class="wire" style="animation-delay:-0.18s" d="M0 118 H11 l26 23 h36 l26 -23 H170" stroke-dasharray="17 233" stroke-dashoffset="-59" stroke-width="4"/></g><g fill="none" stroke="#5ff3cf" stroke-linecap="round"><path d="M170 94 H281 l26 -23 h36 l26 23 H480" opacity=".35" stroke-width="2"/>
+<path class="wire" style="animation-delay:-0.80s" d="M170 94 H281 l26 -23 h36 l26 23 H480" stroke-dasharray="17 233" stroke-dashoffset="-101" stroke-width="4"/></g><circle cx="307" cy="71" r="4" stroke="#5ff3cf" fill="#0b1827"/><g fill="none" stroke="#5ff3cf" stroke-linecap="round"><path d="M170 106 H281 l26 0 h36 l26 0 H480" opacity=".35" stroke-width="2"/>
+<path class="wire" style="animation-delay:-0.98s" d="M170 106 H281 l26 0 h36 l26 0 H480" stroke-dasharray="17 233" stroke-dashoffset="-80" stroke-width="4"/></g><g fill="none" stroke="#5ff3cf" stroke-linecap="round"><path d="M170 118 H281 l26 23 h36 l26 -23 H480" opacity=".35" stroke-width="2"/>
+<path class="wire" style="animation-delay:-1.16s" d="M170 118 H281 l26 23 h36 l26 -23 H480" stroke-dasharray="17 233" stroke-dashoffset="-59" stroke-width="4"/></g><circle cx="307" cy="141" r="4" stroke="#5ff3cf" fill="#0b1827"/><g fill="none" stroke="#ffb570" stroke-linecap="round"><path d="M480 94 H591 l26 -23 h36 l26 23 H790" opacity=".35" stroke-width="2"/>
+<path class="wire" style="animation-delay:-1.78s" d="M480 94 H591 l26 -23 h36 l26 23 H790" stroke-dasharray="17 233" stroke-dashoffset="-101" stroke-width="4"/></g><circle cx="617" cy="71" r="4" stroke="#ffb570" fill="#0b1827"/><g fill="none" stroke="#ffb570" stroke-linecap="round"><path d="M480 106 H591 l26 0 h36 l26 0 H790" opacity=".35" stroke-width="2"/>
+<path class="wire" style="animation-delay:-1.96s" d="M480 106 H591 l26 0 h36 l26 0 H790" stroke-dasharray="17 233" stroke-dashoffset="-80" stroke-width="4"/></g><g fill="none" stroke="#ffb570" stroke-linecap="round"><path d="M480 118 H591 l26 23 h36 l26 -23 H790" opacity=".35" stroke-width="2"/>
+<path class="wire" style="animation-delay:-2.14s" d="M480 118 H591 l26 23 h36 l26 -23 H790" stroke-dasharray="17 233" stroke-dashoffset="-59" stroke-width="4"/></g><circle cx="617" cy="141" r="4" stroke="#ffb570" fill="#0b1827"/><g fill="none" stroke="#a69dff" stroke-linecap="round"><path d="M790 94 H861 l26 -23 h36 l26 23 H960" opacity=".35" stroke-width="2"/>
+<path class="wire" style="animation-delay:-2.76s" d="M790 94 H861 l26 -23 h36 l26 23 H960" stroke-dasharray="17 233" stroke-dashoffset="-101" stroke-width="4"/></g><g fill="none" stroke="#a69dff" stroke-linecap="round"><path d="M790 106 H861 l26 0 h36 l26 0 H960" opacity=".35" stroke-width="2"/>
+<path class="wire" style="animation-delay:-2.94s" d="M790 106 H861 l26 0 h36 l26 0 H960" stroke-dasharray="17 233" stroke-dashoffset="-80" stroke-width="4"/></g><g fill="none" stroke="#a69dff" stroke-linecap="round"><path d="M790 118 H861 l26 23 h36 l26 -23 H960" opacity=".35" stroke-width="2"/>
+<path class="wire" style="animation-delay:-3.12s" d="M790 118 H861 l26 23 h36 l26 -23 H960" stroke-dasharray="17 233" stroke-dashoffset="-59" stroke-width="4"/></g>
+<g transform="translate(170 85)" color="#5ff3cf">
+<g stroke="currentColor" stroke-linejoin="round">
+<path d="M-97 23L0 -14 97 23V36L0 73 -97 36Z" fill="#0a1829" stroke-width="2" opacity=".63"/>
+<path d="M-97 23L0 -14 97 23 0 60Z" fill="#122638" stroke-width="2"/>
+<path d="M-77 23L0 -5 77 23 0 51Z" fill="currentColor" fill-opacity=".10" stroke-opacity=".46"/>
+<path d="M-79 37l15 6m6 2 7 3m122-8 10-4" stroke-width="4"/>
+<g transform="translate(0 -8)" stroke-linecap="round" fill="none"><g class="tile" style="animation-delay:0.0s"><rect x="-24" y="-39" width="48" height="78" rx="9" stroke-width="4" fill="#0d2732"/>
+<path d="M-6-31H6 M-5 30H5" stroke-width="4"/>
+<path d="M-14-14H5M-14-5H14M-14 4H3M-14 13H10" opacity=".55" stroke-width="3"/>
+<path class="scan" d="M-17 0H17" stroke="#e6fffb" stroke-width="4"/></g></g>
+</g>
+<text y="112" font-size="32" font-weight="700">Mobile</text></g>
+<g transform="translate(480 85)" color="#ffb570">
+<g stroke="currentColor" stroke-linejoin="round">
+<path d="M-97 23L0 -14 97 23V36L0 73 -97 36Z" fill="#0a1829" stroke-width="2" opacity=".63"/>
+<path d="M-97 23L0 -14 97 23 0 60Z" fill="#122638" stroke-width="2"/>
+<path d="M-77 23L0 -5 77 23 0 51Z" fill="currentColor" fill-opacity=".10" stroke-opacity=".46"/>
+<path d="M-79 37l15 6m6 2 7 3m122-8 10-4" stroke-width="4"/>
+<g transform="translate(0 -8)" stroke-linecap="round" fill="none"><g class="tile" style="animation-delay:-0.65s"><path d="M0 -39Q12 -29 34 -26V-7Q34 21 0 40Q-34 21 -34 -7V-26Q-12 -29 0 -39Z" stroke-width="4" fill="#302531"/>
+<path d="M-14 0l10 10 20-22" stroke-width="6" opacity=".28"/>
+<path class="check" d="M-14 0l10 10 20-22" stroke-width="6" stroke="#fff6d9"/></g></g>
+</g>
+<text y="112" font-size="32" font-weight="700">Security</text></g>
+<g transform="translate(790 85)" color="#a69dff">
+<g stroke="currentColor" stroke-linejoin="round">
+<path d="M-97 23L0 -14 97 23V36L0 73 -97 36Z" fill="#0a1829" stroke-width="2" opacity=".63"/>
+<path d="M-97 23L0 -14 97 23 0 60Z" fill="#122638" stroke-width="2"/>
+<path d="M-77 23L0 -5 77 23 0 51Z" fill="currentColor" fill-opacity=".10" stroke-opacity=".46"/>
+<path d="M-79 37l15 6m6 2 7 3m122-8 10-4" stroke-width="4"/>
+<g transform="translate(0 -8)" stroke-linecap="round" fill="none"><g class="tile" style="animation-delay:-1.3s"><path d="M-33 -20L0 -33" stroke-width="2.6" opacity=".8"/><path d="M-33 -20L0 0" stroke-width="2.6" opacity=".8"/><path d="M-33 -20L0 33" stroke-width="2.6" opacity=".8"/><path d="M-33 20L0 -33" stroke-width="2.6" opacity=".8"/><path d="M-33 20L0 0" stroke-width="2.6" opacity=".8"/><path d="M-33 20L0 33" stroke-width="2.6" opacity=".8"/><path d="M0 -33L33 -17" stroke-width="2.6" opacity=".8"/><path d="M0 -33L33 17" stroke-width="2.6" opacity=".8"/><path d="M0 0L33 -17" stroke-width="2.6" opacity=".8"/><path d="M0 0L33 17" stroke-width="2.6" opacity=".8"/><path d="M0 33L33 -17" stroke-width="2.6" opacity=".8"/><path d="M0 33L33 17" stroke-width="2.6" opacity=".8"/><circle r="7.5" cx="-33" cy="-20" fill="#302d58" stroke-width="3"/><circle class="neuron" style="animation-delay:0.0s" r="5.5" cx="-33" cy="-20" fill="#efeaff" stroke="none"/><circle r="7.5" cx="-33" cy="20" fill="#302d58" stroke-width="3"/><circle class="neuron" style="animation-delay:0.0s" r="5.5" cx="-33" cy="20" fill="#efeaff" stroke="none"/><circle r="7.5" cx="0" cy="-33" fill="#302d58" stroke-width="3"/><circle class="neuron" style="animation-delay:-0.42s" r="5.5" cx="0" cy="-33" fill="#efeaff" stroke="none"/><circle r="7.5" cx="0" cy="0" fill="#302d58" stroke-width="3"/><circle class="neuron" style="animation-delay:-0.42s" r="5.5" cx="0" cy="0" fill="#efeaff" stroke="none"/><circle r="7.5" cx="0" cy="33" fill="#302d58" stroke-width="3"/><circle class="neuron" style="animation-delay:-0.42s" r="5.5" cx="0" cy="33" fill="#efeaff" stroke="none"/><circle r="7.5" cx="33" cy="-17" fill="#302d58" stroke-width="3"/><circle class="neuron" style="animation-delay:-0.84s" r="5.5" cx="33" cy="-17" fill="#efeaff" stroke="none"/><circle r="7.5" cx="33" cy="17" fill="#302d58" stroke-width="3"/><circle class="neuron" style="animation-delay:-0.84s" r="5.5" cx="33" cy="17" fill="#efeaff" stroke="none"/></g></g>
+</g>
+<text y="112" font-size="32" font-weight="700">AI</text></g>
+</svg>

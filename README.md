@@ -19,6 +19,8 @@ Computer Science · Sukkur IBA University · Pakistan 🇵🇰
   <a href="#project-lab">Projects</a> &nbsp; / &nbsp; <a href="#github-activity">Activity</a> &nbsp; / &nbsp; <a href="#toolkit">Tech stack</a> &nbsp; / &nbsp; <a href="#recognition">Recognition</a>
 </p>
 
+<a href="#toolkit"><img width="100%" src="https://raw.githubusercontent.com/AzharDayo/AzharDayo/main/assets/signal.svg" alt="A signal travels from a mobile app through a security check to a neural network. View my toolkit."></a>
+
 I’m **Azhar Ali**. I build desktop tools, games and cross-platform mobile apps. My core languages are **C++, Java and Python**. I use Kali Linux for development and testing.
 
 As a [freelance developer](https://azharalidayo.me/#experience), I work directly with clients from the first conversation to deployment. I design mobile interfaces, track down performance issues and maintain apps after launch. My experience also includes a software engineering internship at **10Pearls**.
@@ -44,6 +46,21 @@ As a [freelance developer](https://azharalidayo.me/#experience), I work directly
 </p>
 
 [Chatbot walkthrough](https://github.com/AzharDayo/Simple-Gemini-API-Chatbot/blob/master/PROJECT_DOCUMENTATION.md) &nbsp; · &nbsp; [Recursive vs. iterative search](https://github.com/AzharDayo/DSA/blob/main/DSA%20LAB/LAB_7/Search.java) &nbsp; · &nbsp; [Live portfolio](https://azharalidayo.me/)
+
+**Search Lab · Find 23**
+
+Start in the middle of `[3, 8, 12, 17, 23, 31, 42]`. How many comparisons will binary search need?
+
+<details>
+<summary><b>▶ Reveal the answer and watch the search</b></summary>
+
+<br>
+
+<img width="100%" src="https://raw.githubusercontent.com/AzharDayo/AzharDayo/main/assets/search.svg" alt="Three comparisons. Start at 17, go right to 31, then left to 23.">
+
+**Three comparisons.** 17 is too small, so we keep the three numbers on its right. Their middle value, 31, is too large. That leaves 23.
+
+</details>
 
 <a name="oscar"></a>
 
