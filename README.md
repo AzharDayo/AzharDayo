@@ -10,15 +10,57 @@
 
 </div>
 
-## 👋 Hey, I'm Azhar
+<p align="center">
+  <a href="#github-activity">Activity</a> &nbsp; / &nbsp; <a href="#project-lab">Projects</a> &nbsp; / &nbsp; <a href="#toolkit">Tech stack</a> &nbsp; / &nbsp; <a href="#recognition">Recognition</a>
+</p>
 
 I build mobile apps with **Flutter**, web applications with **React and Node.js**, and developer tools with **Python**. My experience includes a **software engineering internship at 10Pearls** and freelance work taking client projects from the first conversation through delivery.
 
-I got interested in access control while building an e-commerce app. Now I’m applying the same question to AI tools. **What should an agent be allowed to do on its own?**
+## GitHub activity
 
-## ⚡ Inside my lab
+<a href="https://github.com/AzharDayo?tab=overview#js-contribution-activity"><img src="https://gitshine.com/card/AzharDayo?layout=snake&amp;theme=dark" width="100%" alt="Animated snake moving across Azhar’s last twelve months of contributions"></a>
+
+<p align="center">
+  <a href="https://github.com/AzharDayo?tab=overview#js-contribution-activity">Contribution history ↗</a> &nbsp; · &nbsp; <a href="https://github.com/AzharDayo?tab=repositories">Repositories ↗</a>
+</p>
+
+<a href="https://github.com/AzharDayo?tab=overview#js-contribution-activity"><img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AzharDayo&amp;bg_color=0B1827&amp;color=BCDEDD&amp;line=60E5CE&amp;point=FFB474&amp;area=true&amp;area_color=158F78&amp;hide_border=true&amp;radius=15&amp;custom_title=Daily%20contributions%20%C2%B7%20Last%2031%20days" alt="Daily GitHub contributions over the last 31 days"></a>
+
+<details>
+<summary><b>🟩 Explore the green calendar and coding streaks</b></summary>
+
+<br>
+
+<a href="https://github.com/AzharDayo?tab=overview"><img width="100%" src="https://ghchart.rshah.org/16883e/AzharDayo" alt="Azhar’s green GitHub contribution calendar"></a>
+
+<p align="center">
+  <img width="540" src="https://streak-stats.demolab.com/?user=AzharDayo&amp;theme=dark&amp;hide_border=true&amp;background=0B1827&amp;ring=60E5CE&amp;fire=FFB474&amp;currStreakLabel=60E5CE&amp;sideLabels=BEE8E5" alt="Total contributions, current streak and longest streak">
+</p>
+
+</details>
+
+<details>
+<summary><b>🏙️ Switch to a 3D view of my year</b></summary>
+
+<br>
+
+<img src="https://gitshine.com/card/AzharDayo?layout=city&amp;theme=dark" width="100%" alt="A 3D contribution skyline with one building per day">
+
+</details>
+
+## Project lab
+
+<p align="center">
+  <a href="https://github.com/AzharDayo/Simple-Gemini-API-Chatbot"><img src="https://raw.githubusercontent.com/AzharDayo/AzharDayo/main/assets/gemini.svg" width="32%" alt="Gemini chatbot repository"></a>
+  <a href="https://github.com/AzharDayo/DSA"><img src="https://raw.githubusercontent.com/AzharDayo/AzharDayo/main/assets/dsa.svg" width="32%" alt="Java search algorithms repository"></a>
+  <a href="https://github.com/AzharDayo/AzharAli-Portfolio"><img src="https://raw.githubusercontent.com/AzharDayo/AzharDayo/main/assets/portfolio.svg" width="32%" alt="Portfolio source"></a>
+</p>
+
+[Chatbot walkthrough](https://github.com/AzharDayo/Simple-Gemini-API-Chatbot/blob/master/PROJECT_DOCUMENTATION.md) &nbsp; · &nbsp; [Recursive vs. iterative search](https://github.com/AzharDayo/DSA/blob/main/DSA%20LAB/LAB_7/Search.java) &nbsp; · &nbsp; [Live portfolio](https://azharalidayo.me/)
 
 ### OSCAR AI &nbsp; · &nbsp; Local coding assistant
+
+<img src="https://raw.githubusercontent.com/AzharDayo/AzharDayo/main/assets/console.svg" width="100%" alt="Animated OSCAR robot running through planning, testing and human review">
 
 My coding assistant proposes a Python patch and shows me the diff. I can run it in isolation, compare a failed fix with its retry and decide whether to keep the change. The original file stays intact.
 
@@ -36,14 +78,6 @@ The offline demo runs real Linux checks with scripted model replies. Live model 
 
 </details>
 
-### Public code
-
-| Project | What to look for |
-| --- | --- |
-| [**Gemini AI Chatbot ↗**](https://github.com/AzharDayo/Simple-Gemini-API-Chatbot) | A browser chat interface built with JavaScript, the Fetch API and Gemini. [Walk through the implementation](https://github.com/AzharDayo/Simple-Gemini-API-Chatbot/blob/master/PROJECT_DOCUMENTATION.md). |
-| [**Data Structures & Algorithms ↗**](https://github.com/AzharDayo/DSA) | My Java lab work. Compare [iterative and recursive search](https://github.com/AzharDayo/DSA/blob/main/DSA%20LAB/LAB_7/Search.java) on the same array. |
-| [**Developer Portfolio ↗**](https://github.com/AzharDayo/AzharAli-Portfolio) | A responsive site built with semantic HTML, CSS and vanilla JavaScript. [Visit the live site](https://azharalidayo.me/). |
-
 <details>
 <summary><b>🌐 Explore my networking, web and mobile projects</b></summary>
 
@@ -57,7 +91,7 @@ The offline demo runs real Linux checks with scripted model replies. Live model 
 
 </details>
 
-## 🧰 Tech stack
+## Toolkit
 
 **Languages**
 
@@ -81,7 +115,7 @@ The offline demo runs real Linux checks with scripted model replies. Live model 
 
 </details>
 
-## 🏆 Recognition & community
+## Recognition
 
 - **SEEF Merit Scholar** · Top 5% of my class at Sukkur IBA University
 - **Prime Minister’s Laptop Scheme** · Merit recipient

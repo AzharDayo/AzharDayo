@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="187" viewBox="0 0 340 187">
+<title>Search Lab · Java + Algorithms</title>
+<style>@keyframes pop{0%,65%,100%{opacity:1}30%{opacity:.2}}@keyframes trace{0%,100%{stroke-dashoffset:0}45%{stroke-dashoffset:65}}@media(prefers-reduced-motion:no-preference){.pop{animation:pop 2.7s infinite}.trace{stroke-dasharray:70;animation:trace 4s infinite}}</style>
+<rect width="340" height="187" fill="#0b1827" rx="17"/>
+<g color="#ffb474" fill="#ffb474"><path d="M31 71L74 28L117 71M74 28V72" stroke="currentColor" stroke-width="3" fill="none"/><circle class="pop" style="animation-delay:0s" cx="74" cy="28" r="10"/><circle class="pop" style="animation-delay:0.34s" cx="31" cy="71" r="10"/><circle class="pop" style="animation-delay:0.68s" cx="74" cy="71" r="10"/><circle class="pop" style="animation-delay:1.02s" cx="117" cy="71" r="10"/><path d="M282 56l29-29m-23 0h23v23" stroke="#ffb474" stroke-width="4" fill="none"/></g>
+<text x="22" y="127" font-family="DejaVu Sans,sans-serif" font-size="30" font-weight="bold" fill="#f0fafc">Search Lab</text>
+<text x="23" y="162" font-family="DejaVu Sans Mono,monospace" font-size="21" fill="#ffb474">Java + Algorithms</text></svg>

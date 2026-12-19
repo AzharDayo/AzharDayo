@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="187" viewBox="0 0 340 187">
+<title>Portfolio · HTML + CSS + JS</title>
+<style>@keyframes pop{0%,65%,100%{opacity:1}30%{opacity:.2}}@keyframes trace{0%,100%{stroke-dashoffset:0}45%{stroke-dashoffset:65}}@media(prefers-reduced-motion:no-preference){.pop{animation:pop 2.7s infinite}.trace{stroke-dasharray:70;animation:trace 4s infinite}}</style>
+<rect width="340" height="187" fill="#0b1827" rx="17"/>
+<g color="#9fb3ff" fill="#9fb3ff"><g stroke="currentColor" stroke-width="3"><rect x="22" y="18" width="102" height="66" rx="8" fill="none"/><path d="M22 35H124" /><path d="M35 25h4m4 0h4m4 0h4" stroke-width="4"/><path d="M37 49H100M37 60H77M37 71H94" class="trace" stroke-width="5"/></g><path d="M282 56l29-29m-23 0h23v23" stroke="#9fb3ff" stroke-width="4" fill="none"/></g>
+<text x="22" y="127" font-family="DejaVu Sans,sans-serif" font-size="30" font-weight="bold" fill="#f0fafc">Portfolio</text>
+<text x="23" y="162" font-family="DejaVu Sans Mono,monospace" font-size="21" fill="#9fb3ff">HTML + CSS + JS</text></svg>
