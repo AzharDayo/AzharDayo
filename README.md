@@ -3,7 +3,11 @@
 
 <a href="https://azharalidayo.me/"><img width="100%" src="https://raw.githubusercontent.com/AzharDayo/AzharDayo/main/assets/indus.svg" alt="Azhar Ali · Software Developer · Mobile, cybersecurity and AI · Animated railway crossing in Sukkur at dusk"></a>
 
-**Computer Science · Sukkur IBA University** &nbsp; 🇵🇰
+**Software Developer & Mobile App Specialist**
+
+Computer Science · Sukkur IBA University · Pakistan 🇵🇰
+
+**[Open to remote work worldwide](https://azharalidayo.me/#contact)**
 
 <a href="https://azharalidayo.me/"><img height="30" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-60E5CE?style=for-the-badge&amp;logo=vercel&amp;logoColor=081523"></a>
 <a href="https://www.linkedin.com/in/azhar-ali-994242330"><img height="30" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-155DA8?style=for-the-badge"></a>
@@ -15,11 +19,23 @@
   <a href="#project-lab">Projects</a> &nbsp; / &nbsp; <a href="#github-activity">Activity</a> &nbsp; / &nbsp; <a href="#toolkit">Tech stack</a> &nbsp; / &nbsp; <a href="#recognition">Recognition</a>
 </p>
 
-I’m **Azhar**. I build Flutter apps for clients, web apps with React and Node.js, and developer tools in Python. My experience includes a software engineering internship at **10Pearls** and freelance work from the first client call through delivery.
+I’m **Azhar Ali**. I build desktop tools, games and cross-platform mobile apps. My core languages are **C++, Java and Python**. I use Kali Linux for development and testing.
 
-Right now I’m building **[OSCAR AI](#oscar)** to help me test AI-generated patches before I keep them.
+As a [freelance developer](https://azharalidayo.me/#experience), I work directly with clients from the first conversation to deployment. I design mobile interfaces, track down performance issues and maintain apps after launch. My experience also includes a software engineering internship at **10Pearls**.
 
 ## Project lab
+
+### [Selected work from my portfolio ↗](https://azharalidayo.me/#projects)
+
+| Project | What I worked on |
+| --- | --- |
+| **Snake** · Java | Wrote the game loop with progressive difficulty, collision detection and live scoring. |
+| **Chess** · Java | Built a turn-based graphical interface with legal-move validation and checkmate detection. |
+| **Currency Converter** · C++ | Integrated live exchange rates and handled invalid amounts and failed API requests. |
+| **Job Portal** · Mobile concept | Designed separate flows for employers to post jobs and candidates to track applications. |
+| **Instant Messaging** · Mobile | Used sockets for real-time messages, group conversations and multimedia sharing. |
+
+### Explore the code
 
 <p align="center">
   <a href="https://github.com/AzharDayo/Simple-Gemini-API-Chatbot"><img src="https://raw.githubusercontent.com/AzharDayo/AzharDayo/main/assets/gemini.svg" width="32%" alt="Gemini chatbot repository"></a>
@@ -70,15 +86,11 @@ The demo uses scripted model replies. The tests ran in separate Linux workers.
 </details>
 
 <details>
-<summary><b>🌐 Explore my networking, web and mobile projects</b></summary>
+<summary><b>🌐 More work in networking, web and mobile</b></summary>
 
 - **Campus network** · Designed a three-tier network in Cisco Packet Tracer connecting multiple departments.
 - **E-commerce** · Built a React and Node.js application with MySQL and role-based access control.
-- **Mobile development** · Built and shipped 3+ Flutter apps using APIs and state management.
-- **Java chess** · Implemented move validation, check and checkmate detection in a graphical interface.
-- **C++ currency converter** · Integrated live exchange rates with input validation and error handling.
-
-[See more projects on my portfolio →](https://azharalidayo.me/#projects)
+- **Mobile development** · Shipped 3+ Flutter apps using APIs and state management.
 
 </details>
 
@@ -116,6 +128,12 @@ The demo uses scripted model replies. The tests ran in separate Linux workers.
 
 ## Toolkit
 
+[My core skills ↗](https://azharalidayo.me/#skills)
+
+- **Computer science** · Data structures, algorithms, x86 assembly and systematic debugging
+- **Mobile** · Cross-platform UI design, performance testing, deployment and maintenance
+- **Web** · Responsive layouts with HTML, CSS and JavaScript
+
 <div align="center">
 
 **Languages**
@@ -136,7 +154,7 @@ The demo uses scripted model replies. The tests ran in separate Linux workers.
 <summary><b>🔍 Beyond the frameworks</b></summary>
 
 - **Security** · Secure coding, OWASP Top 10 and access control
-- **Systems** · x86 assembly, Linux administration and network design
+- **Systems** · Linux administration and network design
 - **Data science** · Exploratory analysis and predictive modeling in Python
 - **Digital logic** · Combinational circuits and simulation in NI Multisim
 
@@ -152,7 +170,7 @@ The demo uses scripted model replies. The tests ran in separate Linux workers.
 
 <div align="center">
 
-**Open to remote work and collaborations in mobile development, security and AI tooling.**
+**Have a mobile or desktop project in mind?** [Get in touch →](https://azharalidayo.me/#contact)
 
 [Email me](mailto:azharalidayo10@gmail.com) &nbsp; · &nbsp; [Browse my repositories](https://github.com/AzharDayo?tab=repositories) &nbsp; · &nbsp; [View my experience](https://azharalidayo.me/#experience)
 
